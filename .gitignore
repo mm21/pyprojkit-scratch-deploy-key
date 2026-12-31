@@ -1,0 +1,6 @@
+.venv
+__cache__
+__out__
+__pycache__
+*.egg-info
+.doit*

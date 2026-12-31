@@ -1,0 +1,18 @@
+# managed (in part) by pyprojkit: https://github.com/mm21/pyprojkit
+
+[project]
+name = "scratch-pkg"
+version = "0.1.0"
+description = "Temporary test project"
+requires-python = ">=3.12,<4.0" # pyprojkit-managed
+dependencies = []
+
+[dependency-groups]
+dev = ["pyprojkit[release]"]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+pyprojkit = {path = "pyprojkit-0.10.0-py3-none-any.whl"}
