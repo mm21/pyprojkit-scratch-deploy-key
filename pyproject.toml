@@ -4,7 +4,7 @@
 name = "scratch-pkg"
 version = "0.1.1"
 description = "Temporary test project"
-requires-python = ">=3.12,<4.0" # pyprojkit-managed
+requires-python = ">=3.12,<3.99" # pyprojkit-managed
 dependencies = []
 
 [dependency-groups]
